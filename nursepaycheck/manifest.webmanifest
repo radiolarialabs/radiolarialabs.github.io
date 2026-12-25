@@ -1,0 +1,26 @@
+{
+  "name": "NursePayCheck",
+  "short_name": "NursePay",
+  "description": "Catch paycheck, differential, and overtime errors in seconds. 100% private.",
+  "author": "Radiolaria Labs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3efe6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
