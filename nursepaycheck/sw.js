@@ -1,4 +1,5 @@
-const CACHE = "nursepaycheck-v13";
+const CACHE = "nursepaycheck-v14";
+const CACHE_PREFIX = "nursepaycheck-";
 
 function appBase() {
   const scope = self.registration && self.registration.scope;
@@ -60,7 +61,13 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE)
+            .map((key) => caches.delete(key)),
+        ),
+      )
       .then(() => self.clients.claim()),
   );
 });
