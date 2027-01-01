@@ -121,7 +121,7 @@
                 <span>Filing Status</span>
                 <select id="tax-status">
                   <option value="single">Single</option>
-                  <option value="married">Married</option>
+                  <option value="married">Married filing jointly</option>
                 </select>
               </label>
               ${c5(`tax-state`,`State Tax %`,`type="number" min="0" max="20" step="0.01" inputmode="decimal" value="5"`)}
@@ -134,6 +134,7 @@
             <div><dt>Est. Self-Employment Tax</dt><dd data-out="selfEmploymentTax">$0.00</dd></div>
             <div><dt>Est. Quarterly Tax Set-Aside</dt><dd data-out="quarterlySetAside">$0.00</dd></div>
           </dl>
+          <p class="calc-note">Uses 2026 federal tax figures.</p>
           <p class="calc-disclaimer">Estimates only for planning; not tax, accounting, or legal advice.</p>
           <div class="calc-ctas">
             <a class="calc-cta" href="${Q(t)}" data-calc-cta="1099_tax" data-calc-target="invoicekeep" data-destination-url="${Q(p5)}" rel="noopener noreferrer">Create Free Invoice in InvoiceKeep</a>
