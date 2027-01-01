@@ -1,4 +1,4 @@
-const CACHE = "nursepaycheck-v14";
+const CACHE = "nursepaycheck-v15";
 const CACHE_PREFIX = "nursepaycheck-";
 
 function appBase() {

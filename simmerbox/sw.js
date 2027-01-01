@@ -1,4 +1,4 @@
-const CACHE = "simmerbox-shell-v5";
+const CACHE = "simmerbox-shell-v7";
 const BASE = new URL("./", self.location.href).pathname;
 
 function asset(path) {
